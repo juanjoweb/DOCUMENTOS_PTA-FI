@@ -4,7 +4,7 @@
   "institution": "Institución Educativa Villa de San Andrés",
   "territory": "Aguachica, Cesar",
   "year": 2026,
-  "updated": "6 de diciembre de 2026",
+  "updated": "7 de diciembre de 2026",
   "portalUrl": "https://juanjoweb.github.io/DOCUMENTOS_PTA-FI/momento-iii/",
   "phases": [
     {
@@ -65,9 +65,9 @@
           "id": "E001",
           "row": 10,
           "title": "Registro visual de estudiantes",
-          "url": "https://photos.google.com/u/4/photo/AF1QipNE25zgaBqU2JAc6L6Fbw2-AN3cSyO2XfUMAur-",
+          "url": "https://photos.app.goo.gl/5pUc466RAg31gMJB6",
           "type": "Fotos y videos",
-          "accountAccess": true,
+          "accountAccess": false,
           "qr": "qr/E001.svg"
         },
         {
@@ -467,9 +467,9 @@
       "id": "E001",
       "row": 10,
       "title": "Registro visual de estudiantes",
-      "url": "https://photos.google.com/u/4/photo/AF1QipNE25zgaBqU2JAc6L6Fbw2-AN3cSyO2XfUMAur-",
+      "url": "https://photos.app.goo.gl/5pUc466RAg31gMJB6",
       "type": "Fotos y videos",
-      "accountAccess": true,
+      "accountAccess": false,
       "qr": "qr/E001.svg"
     },
     {
@@ -716,5 +716,5 @@
       "qr": "qr/E028.svg"
     }
   ],
-  "catalogHash": "f1cf65b435caef227b6f7b7c2b89c6db2a7643a00ee7bb0793550c85d0c45347"
+  "catalogHash": "72bbedec3cc054243178a36254c1a0dc874ec66d300090b39fdccabae803d501"
 }
