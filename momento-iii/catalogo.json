@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "title": "Momento III",
+  "institution": "Institución Educativa Villa de San Andrés",
+  "territory": "Aguachica, Cesar",
+  "year": 2026,
+  "updated": "6 de diciembre de 2026",
+  "portalUrl": "https://juanjoweb.github.io/DOCUMENTOS_PTA-FI/momento-iii/",
+  "phases": [
+    {
+      "id": "apropiar",
+      "title": "Apropiar",
+      "range": "Filas 8 y 9",
+      "description": "Los referentes y la lectura del contexto orientan el trabajo pedagógico.",
+      "first": 8,
+      "last": 9
+    },
+    {
+      "id": "evaluar",
+      "title": "Evaluar",
+      "range": "Filas 10 a 15",
+      "description": "Las voces de la comunidad y el balance de las experiencias.",
+      "first": 10,
+      "last": 15
+    },
+    {
+      "id": "sistematizar",
+      "title": "Sistematizar",
+      "range": "Filas 16 a 22",
+      "description": "La memoria del año, las narrativas y los aprendizajes compartidos.",
+      "first": 16,
+      "last": 22
+    },
+    {
+      "id": "proyectar",
+      "title": "Proyectar",
+      "range": "Filas 23 a 30",
+      "description": "La continuidad y el fortalecimiento de la formación integral en 2027.",
+      "first": 23,
+      "last": 30
+    }
+  ],
+  "rows": [
+    {
+      "number": 8,
+      "phase": "apropiar",
+      "title": "Espacios de estudio y diálogo sobre los Lineamientos Curriculares para la Formación Integral y Guía 34 (Actualización)",
+      "summary": "Referentes curriculares, Guía 34, materiales de apropiación, relatorías de CDA y recursos de formación organizados.",
+      "links": []
+    },
+    {
+      "number": 9,
+      "phase": "apropiar",
+      "title": "Diálogo de los referentes con las realidades, prácticas y experiencias del EE",
+      "summary": "Lectura de contexto, PEI, Foro Mesa 10 e informe de educación rural articulados como referentes de la realidad institucional.",
+      "links": []
+    },
+    {
+      "number": 10,
+      "phase": "evaluar",
+      "title": "Círculos de conversación con estudiantes",
+      "summary": "Informe estudiantil v1.2 con 27 respuestas, voces, gráficos y propuestas disponible como soporte principal.",
+      "links": [
+        {
+          "id": "E001",
+          "row": 10,
+          "title": "Registro visual de estudiantes",
+          "url": "https://photos.google.com/u/4/photo/AF1QipNE25zgaBqU2JAc6L6Fbw2-AN3cSyO2XfUMAur-",
+          "type": "Fotos y videos",
+          "accountAccess": true,
+          "qr": "qr/E001.svg"
+        },
+        {
+          "id": "E002",
+          "row": 10,
+          "title": "Coreografía Earth Song",
+          "url": "https://photos.app.goo.gl/tiVCh8Kvyt6KUoyX8",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E002.svg"
+        },
+        {
+          "id": "E003",
+          "row": 10,
+          "title": "English Day",
+          "url": "https://photos.app.goo.gl/tuXXRqLBjBR2wPpY6",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E003.svg"
+        },
+        {
+          "id": "E004",
+          "row": 10,
+          "title": "Guardianes del planeta",
+          "url": "https://photos.app.goo.gl/gRERLEcSxAMjpW5d9",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E004.svg"
+        },
+        {
+          "id": "E005",
+          "row": 10,
+          "title": "Maquetas de la Institución",
+          "url": "https://photos.app.goo.gl/FLs9GkMmTas7LWy88",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E005.svg"
+        },
+        {
+          "id": "E006",
+          "row": 10,
+          "title": "Olimpiadas matemáticas",
+          "url": "https://photos.app.goo.gl/HRE8AADv9mkQsUbt9",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E006.svg"
+        },
+        {
+          "id": "E007",
+          "row": 10,
+          "title": "Titeres El hombre caiman y el Mohan",
+          "url": "https://photos.app.goo.gl/kohfFLb5f7UbujuUA",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E007.svg"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "phase": "evaluar",
+      "title": "Encuentros con familias",
+      "summary": "Informe de familias v1.2 con 48 respuestas, testimonios y propuestas organizado con sus soportes.",
+      "links": []
+    },
+    {
+      "number": 12,
+      "phase": "evaluar",
+      "title": "Talleres con docentes para analizar transformaciones pedagógicas",
+      "summary": "Informe docente de cierre y registros de acompañamiento de la vigencia organizados.",
+      "links": []
+    },
+    {
+      "number": 13,
+      "phase": "evaluar",
+      "title": "Diálogos y sesiones de reflexión con directivos",
+      "summary": "Síntesis directiva de una hoja organizada: liderazgo, gestión de recursos, respaldo docente y proyección 2027 con identidad rural; acompañada por registros e informes institucionales.",
+      "links": []
+    },
+    {
+      "number": 14,
+      "phase": "evaluar",
+      "title": "Diálogos y sesiones conjuntas en comunidades de aprendizaje de tutores y tutoras",
+      "summary": "Actas, relatorías, agendas y recursos de la CDA Ubuntu organizados para reconstruir el trabajo compartido de 2026.",
+      "links": [
+        {
+          "id": "E008",
+          "row": 14,
+          "title": "Formación Integral IEVSA",
+          "url": "https://whatsapp.com/channel/0029VasadAL90x330ix5wS3Z",
+          "type": "Comunidad",
+          "accountAccess": false,
+          "qr": "qr/E008.svg"
+        },
+        {
+          "id": "E009",
+          "row": 14,
+          "title": "Reunión en CDA UBUNTU",
+          "url": "https://photos.app.goo.gl/orDzS7ThTCwFcA6AA",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E009.svg"
+        },
+        {
+          "id": "E021",
+          "row": 14,
+          "title": "Acta CDA Ubuntu del 18 de septiembre",
+          "url": "https://drive.google.com/file/d/1GDAtKL2g_mjdw8Y0TiNAVXBIW3OOOVXc/view",
+          "type": "Documentos y recursos",
+          "accountAccess": false,
+          "qr": "qr/E021.svg"
+        },
+        {
+          "id": "E022",
+          "row": 14,
+          "title": "Acta CDA Ubuntu del 2 de octubre",
+          "url": "https://drive.google.com/file/d/1Fp4XkNCQYLnfgiaygpQPGDpCUW09_3RV/view",
+          "type": "Documentos y recursos",
+          "accountAccess": false,
+          "qr": "qr/E022.svg"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "phase": "evaluar",
+      "title": "Análisis de las Estrategias de Formación Integral implementadas",
+      "summary": "Balance general de cierre, consultas de docentes, estudiantes y familias, seguimiento de sesiones y evidencias de CI organizados.",
+      "links": []
+    },
+    {
+      "number": 16,
+      "phase": "sistematizar",
+      "title": "Construcción colectiva de la sistematización del año (PFI-EE)",
+      "summary": "Síntesis anual de una hoja con logros y aprendizajes de la formación integral, crecimiento de siete a diez CI, voces de la comunidad, Buen Trato y proyección 2027; acompañada por el informe anual, el PFI y la narrativa institucional.",
+      "links": []
+    },
+    {
+      "number": 17,
+      "phase": "sistematizar",
+      "title": "Escritura colectiva y colaborativa de narrativas pedagógicas con docentes",
+      "summary": "Informe Universo IEVSA en Word y PDF con narrativas de diez Centros de Interés, aprendizajes, fuentes y proyección 2027 organizado.",
+      "links": []
+    },
+    {
+      "number": 18,
+      "phase": "sistematizar",
+      "title": "Actualización de instrumentos de armonización y articulación curricular",
+      "summary": "Matrices de articulación de los CI, planes ajustados, planeaciones y soportes de trabajo curricular organizados.",
+      "links": []
+    },
+    {
+      "number": 19,
+      "phase": "sistematizar",
+      "title": "Diseño de formas de sistematización y comunicación de resultados",
+      "summary": "Informes académicos y socioemocionales QSQS, tableros, comparativos y piezas de comunicación de resultados organizados.",
+      "links": [
+        {
+          "id": "E010",
+          "row": 19,
+          "title": "QSQS y SAFI",
+          "url": "https://photos.app.goo.gl/7f6qJun4FJNxXk6U8",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E010.svg"
+        },
+        {
+          "id": "E011",
+          "row": 19,
+          "title": "Uso del Instrumento QSQS F2",
+          "url": "https://photos.app.goo.gl/nHkcVVWkQC63LZLLA",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E011.svg"
+        },
+        {
+          "id": "E012",
+          "row": 19,
+          "title": "Socialización QSQS IEVSA",
+          "url": "https://photos.app.goo.gl/sx4ZwzS1k8fMoT7V7",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E012.svg"
+        },
+        {
+          "id": "E023",
+          "row": 19,
+          "title": "Excel QSQS EXA fase 2 IEVSA v2.1.5",
+          "url": "https://docs.google.com/spreadsheets/d/1XfbxiHNy1BYYzGq8g65tfpIfMtKg1mn2/edit",
+          "type": "Documentos y recursos",
+          "accountAccess": false,
+          "qr": "qr/E023.svg"
+        },
+        {
+          "id": "E025",
+          "row": 19,
+          "title": "Resultados académicos y socioemocionales QSQS",
+          "url": "https://juanjoweb.github.io/qsqs-villa-san-andres/",
+          "type": "Resultados y herramientas",
+          "accountAccess": false,
+          "qr": "qr/E025.svg"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "phase": "sistematizar",
+      "title": "Organización y participación en la muestra integradora de cierre",
+      "summary": "Programa, convocatoria y registros audiovisuales del cierre del 18 de noviembre, semana cultural y preparación de clausura organizados por jornada.",
+      "links": [
+        {
+          "id": "E013",
+          "row": 20,
+          "title": "Desfile Inaugural",
+          "url": "https://photos.app.goo.gl/kiJkLT3NWinAoNXFA",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E013.svg"
+        },
+        {
+          "id": "E014",
+          "row": 20,
+          "title": "Energias renovables",
+          "url": "https://photos.app.goo.gl/Loz7o2M45Mz7DL6u6",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E014.svg"
+        },
+        {
+          "id": "E015",
+          "row": 20,
+          "title": "Escenificación mundo animal IEVSA",
+          "url": "https://photos.app.goo.gl/nrka2mqR6Hvuwq1z6",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E015.svg"
+        },
+        {
+          "id": "E016",
+          "row": 20,
+          "title": "Participación por grados",
+          "url": "https://photos.app.goo.gl/7bHvdqTd8NCnNCRSA",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E016.svg"
+        },
+        {
+          "id": "E017",
+          "row": 20,
+          "title": "Alfombra roja primaria y transición",
+          "url": "https://photos.app.goo.gl/hJkDeXyLpNodEo617",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E017.svg"
+        },
+        {
+          "id": "E018",
+          "row": 20,
+          "title": "Marco de los recuerdos grado",
+          "url": "https://photos.app.goo.gl/SYULZT9X9QrDfKns7",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E018.svg"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "phase": "sistematizar",
+      "title": "Identificación de prácticas significativas para el banco de experiencias microrregional",
+      "summary": "Ficha de Bienestar Emocional y Buen Trato, archivo Proyecto Emociones y sitio institucional enlazados como experiencia destacada.",
+      "links": [
+        {
+          "id": "E019",
+          "row": 21,
+          "title": "El Buen Trato",
+          "url": "https://sites.google.com/view/buentratoievsa/inicio",
+          "type": "Sitio institucional",
+          "accountAccess": false,
+          "qr": "qr/E019.svg"
+        },
+        {
+          "id": "E020",
+          "row": 21,
+          "title": "Album audiovisual El Buen Trato",
+          "url": "https://photos.app.goo.gl/5CKFwGcxuYPyqfWk9",
+          "type": "Fotos y videos",
+          "accountAccess": false,
+          "qr": "qr/E020.svg"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "phase": "sistematizar",
+      "title": "Construcción de la narrativa de práctica reflexiva del tutor o tutora",
+      "summary": "Reflexión del tutor versión 2 organizada como documento principal; se conservan las versiones anteriores.",
+      "links": []
+    },
+    {
+      "number": 23,
+      "phase": "proyectar",
+      "title": "Construcción colectiva de la proyección institucional hacia 2027",
+      "summary": "Análisis DOFA de continuidad en una hoja, con fortalezas docentes, recursos, motivación y valor del proyecto El Buen Trato.",
+      "links": []
+    },
+    {
+      "number": 24,
+      "phase": "proyectar",
+      "title": "Proyección de la articulación curricular e institucional",
+      "summary": "Planes de área, SIEE, propuestas de articulación y referentes institucionales organizados.",
+      "links": []
+    },
+    {
+      "number": 25,
+      "phase": "proyectar",
+      "title": "Definición de procesos, condiciones institucionales y prácticas por transformar",
+      "summary": "Autoevaluación, metas institucionales, PMI y propuestas de transformación reunidos como insumos de mejoramiento.",
+      "links": []
+    },
+    {
+      "number": 26,
+      "phase": "proyectar",
+      "title": "Proyección de relaciones con familias, comunidad y aliados intersectoriales",
+      "summary": "Propuestas de participación comunitaria y referentes de articulación rural organizados.",
+      "links": []
+    },
+    {
+      "number": 27,
+      "phase": "proyectar",
+      "title": "Uso pedagógico de resultados de evaluaciones internas y externas",
+      "summary": "Resultados internos y externos, QSQS por fases, caracterización lectora e informes de Saber y Futuro organizados.",
+      "links": [
+        {
+          "id": "E024",
+          "row": 27,
+          "title": "Excel QSQS EXA fase 2 IEVSA v2.1.5",
+          "url": "https://docs.google.com/spreadsheets/d/1XfbxiHNy1BYYzGq8g65tfpIfMtKg1mn2/edit",
+          "type": "Documentos y recursos",
+          "accountAccess": false,
+          "qr": "qr/E024.svg"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "phase": "proyectar",
+      "title": "Definición de ajustes y seguimiento a las prácticas pedagógicas",
+      "summary": "Propuestas de mejoramiento 2027, matriz de auditoría e instrumentos formativos y socioemocionales organizados.",
+      "links": [
+        {
+          "id": "E026",
+          "row": 28,
+          "title": "Aplicativo QSQS fase 3 en línea",
+          "url": "https://juanjoweb.github.io/qsqs-fase-3/",
+          "type": "Resultados y herramientas",
+          "accountAccess": false,
+          "qr": "qr/E026.svg"
+        },
+        {
+          "id": "E027",
+          "row": 28,
+          "title": "Aplicativo QSQS fase 3 sin conexión",
+          "url": "https://drive.google.com/file/d/1az_yfCVFOh8ZGEeo7AkWxDjpKpCj6N57/view",
+          "type": "Documentos y recursos",
+          "accountAccess": false,
+          "qr": "qr/E027.svg"
+        },
+        {
+          "id": "E028",
+          "row": 28,
+          "title": "Manual del aplicativo sin conexión",
+          "url": "https://drive.google.com/file/d/1W3EA9hqSadaxGiwPcGe-bLwYsbJVE80U/view",
+          "type": "Documentos y recursos",
+          "accountAccess": false,
+          "qr": "qr/E028.svg"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "phase": "proyectar",
+      "title": "Definición de tiempos, espacios, recursos y responsabilidades para 2027",
+      "summary": "Antecedentes de tiempos escolares, líderes, materiales y requerimientos de CI disponibles como base de proyección.",
+      "links": []
+    },
+    {
+      "number": 30,
+      "phase": "proyectar",
+      "title": "Validación y formalización de acuerdos institucionales",
+      "summary": "Documento de proyección institucional fortalecido: compromiso directivo con recursos, educación humana, talento y arraigo rural.",
+      "links": []
+    }
+  ],
+  "entries": [
+    {
+      "id": "E001",
+      "row": 10,
+      "title": "Registro visual de estudiantes",
+      "url": "https://photos.google.com/u/4/photo/AF1QipNE25zgaBqU2JAc6L6Fbw2-AN3cSyO2XfUMAur-",
+      "type": "Fotos y videos",
+      "accountAccess": true,
+      "qr": "qr/E001.svg"
+    },
+    {
+      "id": "E002",
+      "row": 10,
+      "title": "Coreografía Earth Song",
+      "url": "https://photos.app.goo.gl/tiVCh8Kvyt6KUoyX8",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E002.svg"
+    },
+    {
+      "id": "E003",
+      "row": 10,
+      "title": "English Day",
+      "url": "https://photos.app.goo.gl/tuXXRqLBjBR2wPpY6",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E003.svg"
+    },
+    {
+      "id": "E004",
+      "row": 10,
+      "title": "Guardianes del planeta",
+      "url": "https://photos.app.goo.gl/gRERLEcSxAMjpW5d9",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E004.svg"
+    },
+    {
+      "id": "E005",
+      "row": 10,
+      "title": "Maquetas de la Institución",
+      "url": "https://photos.app.goo.gl/FLs9GkMmTas7LWy88",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E005.svg"
+    },
+    {
+      "id": "E006",
+      "row": 10,
+      "title": "Olimpiadas matemáticas",
+      "url": "https://photos.app.goo.gl/HRE8AADv9mkQsUbt9",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E006.svg"
+    },
+    {
+      "id": "E007",
+      "row": 10,
+      "title": "Titeres El hombre caiman y el Mohan",
+      "url": "https://photos.app.goo.gl/kohfFLb5f7UbujuUA",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E007.svg"
+    },
+    {
+      "id": "E008",
+      "row": 14,
+      "title": "Formación Integral IEVSA",
+      "url": "https://whatsapp.com/channel/0029VasadAL90x330ix5wS3Z",
+      "type": "Comunidad",
+      "accountAccess": false,
+      "qr": "qr/E008.svg"
+    },
+    {
+      "id": "E009",
+      "row": 14,
+      "title": "Reunión en CDA UBUNTU",
+      "url": "https://photos.app.goo.gl/orDzS7ThTCwFcA6AA",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E009.svg"
+    },
+    {
+      "id": "E021",
+      "row": 14,
+      "title": "Acta CDA Ubuntu del 18 de septiembre",
+      "url": "https://drive.google.com/file/d/1GDAtKL2g_mjdw8Y0TiNAVXBIW3OOOVXc/view",
+      "type": "Documentos y recursos",
+      "accountAccess": false,
+      "qr": "qr/E021.svg"
+    },
+    {
+      "id": "E022",
+      "row": 14,
+      "title": "Acta CDA Ubuntu del 2 de octubre",
+      "url": "https://drive.google.com/file/d/1Fp4XkNCQYLnfgiaygpQPGDpCUW09_3RV/view",
+      "type": "Documentos y recursos",
+      "accountAccess": false,
+      "qr": "qr/E022.svg"
+    },
+    {
+      "id": "E010",
+      "row": 19,
+      "title": "QSQS y SAFI",
+      "url": "https://photos.app.goo.gl/7f6qJun4FJNxXk6U8",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E010.svg"
+    },
+    {
+      "id": "E011",
+      "row": 19,
+      "title": "Uso del Instrumento QSQS F2",
+      "url": "https://photos.app.goo.gl/nHkcVVWkQC63LZLLA",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E011.svg"
+    },
+    {
+      "id": "E012",
+      "row": 19,
+      "title": "Socialización QSQS IEVSA",
+      "url": "https://photos.app.goo.gl/sx4ZwzS1k8fMoT7V7",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E012.svg"
+    },
+    {
+      "id": "E023",
+      "row": 19,
+      "title": "Excel QSQS EXA fase 2 IEVSA v2.1.5",
+      "url": "https://docs.google.com/spreadsheets/d/1XfbxiHNy1BYYzGq8g65tfpIfMtKg1mn2/edit",
+      "type": "Documentos y recursos",
+      "accountAccess": false,
+      "qr": "qr/E023.svg"
+    },
+    {
+      "id": "E025",
+      "row": 19,
+      "title": "Resultados académicos y socioemocionales QSQS",
+      "url": "https://juanjoweb.github.io/qsqs-villa-san-andres/",
+      "type": "Resultados y herramientas",
+      "accountAccess": false,
+      "qr": "qr/E025.svg"
+    },
+    {
+      "id": "E013",
+      "row": 20,
+      "title": "Desfile Inaugural",
+      "url": "https://photos.app.goo.gl/kiJkLT3NWinAoNXFA",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E013.svg"
+    },
+    {
+      "id": "E014",
+      "row": 20,
+      "title": "Energias renovables",
+      "url": "https://photos.app.goo.gl/Loz7o2M45Mz7DL6u6",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E014.svg"
+    },
+    {
+      "id": "E015",
+      "row": 20,
+      "title": "Escenificación mundo animal IEVSA",
+      "url": "https://photos.app.goo.gl/nrka2mqR6Hvuwq1z6",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E015.svg"
+    },
+    {
+      "id": "E016",
+      "row": 20,
+      "title": "Participación por grados",
+      "url": "https://photos.app.goo.gl/7bHvdqTd8NCnNCRSA",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E016.svg"
+    },
+    {
+      "id": "E017",
+      "row": 20,
+      "title": "Alfombra roja primaria y transición",
+      "url": "https://photos.app.goo.gl/hJkDeXyLpNodEo617",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E017.svg"
+    },
+    {
+      "id": "E018",
+      "row": 20,
+      "title": "Marco de los recuerdos grado",
+      "url": "https://photos.app.goo.gl/SYULZT9X9QrDfKns7",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E018.svg"
+    },
+    {
+      "id": "E019",
+      "row": 21,
+      "title": "El Buen Trato",
+      "url": "https://sites.google.com/view/buentratoievsa/inicio",
+      "type": "Sitio institucional",
+      "accountAccess": false,
+      "qr": "qr/E019.svg"
+    },
+    {
+      "id": "E020",
+      "row": 21,
+      "title": "Album audiovisual El Buen Trato",
+      "url": "https://photos.app.goo.gl/5CKFwGcxuYPyqfWk9",
+      "type": "Fotos y videos",
+      "accountAccess": false,
+      "qr": "qr/E020.svg"
+    },
+    {
+      "id": "E024",
+      "row": 27,
+      "title": "Excel QSQS EXA fase 2 IEVSA v2.1.5",
+      "url": "https://docs.google.com/spreadsheets/d/1XfbxiHNy1BYYzGq8g65tfpIfMtKg1mn2/edit",
+      "type": "Documentos y recursos",
+      "accountAccess": false,
+      "qr": "qr/E024.svg"
+    },
+    {
+      "id": "E026",
+      "row": 28,
+      "title": "Aplicativo QSQS fase 3 en línea",
+      "url": "https://juanjoweb.github.io/qsqs-fase-3/",
+      "type": "Resultados y herramientas",
+      "accountAccess": false,
+      "qr": "qr/E026.svg"
+    },
+    {
+      "id": "E027",
+      "row": 28,
+      "title": "Aplicativo QSQS fase 3 sin conexión",
+      "url": "https://drive.google.com/file/d/1az_yfCVFOh8ZGEeo7AkWxDjpKpCj6N57/view",
+      "type": "Documentos y recursos",
+      "accountAccess": false,
+      "qr": "qr/E027.svg"
+    },
+    {
+      "id": "E028",
+      "row": 28,
+      "title": "Manual del aplicativo sin conexión",
+      "url": "https://drive.google.com/file/d/1W3EA9hqSadaxGiwPcGe-bLwYsbJVE80U/view",
+      "type": "Documentos y recursos",
+      "accountAccess": false,
+      "qr": "qr/E028.svg"
+    }
+  ],
+  "catalogHash": "f1cf65b435caef227b6f7b7c2b89c6db2a7643a00ee7bb0793550c85d0c45347"
+}
