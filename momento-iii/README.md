@@ -1,5 +1,11 @@
-Portal de Momento III IEVSA
+# Momento III — interfaces por fila
 
-Interfaz estática organizada por cuatro fases y 23 filas. El catálogo contiene únicamente metadatos y enlaces de respaldo; los archivos pesados permanecen en sus ubicaciones originales.
+Portal institucional con 23 páginas independientes (filas 8 a 30) y 88 páginas HTML adaptadas para consulta web.
 
-La matriz local y el catálogo público se generan desde las mismas direcciones de la hoja Enlaces. Actualizar primero el Excel y regenerar catalogo.json y el bloque catalog-data de index.html. No publicar carpetas locales, datos nominales ni archivos de trabajo.
+Cada interfaz enlaza primero la carpeta correspondiente de la entrega del usuario en Drive, después los apoyos externos y los archivos de la fila. Los documentos se consultan mediante vista previa de Drive; los HTML se sirven desde GitHub Pages. Google Fotos se abre en su plataforma.
+
+Las carpetas y los archivos de Drive no se modifican. Los archivos pesados permanecen en sus respaldos originales. Las referencias antiguas `#fila-N` siguen funcionando y conducen a la nueva interfaz.
+
+Los extractos públicos de observador, transporte y comunicaciones omiten datos personales. Algunas grabaciones citadas por los índices originales solo tenían una ruta local; se conserva la indicación de ausencia de respaldo sin inventar enlaces.
+
+Actualización: 8 de diciembre de 2026.
